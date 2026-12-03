@@ -21,14 +21,15 @@ public class ExpenseCalculator_Activity {
         System.out.println("=========================================");
         System.out.println("      MONTHLY EXPENSE BREAKDOWN          ");
         System.out.println("=========================================");
-        System.out.println("Total Income      : " + income);
+        System.out.printf("Total Income      : %.2f%n", income);
         System.out.println("-----------------------------------------");
-        System.out.println("Food Allowance    : " + foodPercent + "%");
-        System.out.println("Transportation    : " + transportPercent + "%");
-        System.out.println("Rent              : " + rentPercent + "%");
-        System.out.println("Utility Bill      : " + utilityPercent + "%");
+        System.out.printf("Food Allowance    : %.1f%%%n", foodPercent);
+        System.out.printf("Transportation    : %.1f%%%n", transportPercent);
+        System.out.printf("Rent              : %.1f%%%n", rentPercent);
+        System.out.printf("Utility Bill      : %.1f%%%n", utilityPercent);
         System.out.println("-----------------------------------------");
-        System.out.println("Remaining Balance : " + remainingBalance);
+        System.out.printf("Total Expenses    : %.2f%n", totalExpenses);
+        System.out.printf("Remaining Balance : %.2f%n", remainingBalance);
         System.out.println("=========================================");
     }
 }
