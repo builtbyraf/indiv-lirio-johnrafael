@@ -24,8 +24,8 @@ public class DataType_Activity {
         System.out.println("Student ID: " + studentId);
         System.out.println("Age: " + age);
         System.out.println("Birth Year: " + birthYear);
-        System.out.println("Height(meters): " + heightInMeters + "m");
-        System.out.println("Weight(kg): " + weigthInKg+ "kg");
+        System.out.println("Height(meters): " + heightInMeters + " m");
+        System.out.println("Weight(kg): " + weigthInKg+ " kg");
         System.out.println("Contact Number: 63" + contactNumber);
         System.out.println("Course Program: " + courseProgram);
         System.out.println("General Average: " + generalAverage);
