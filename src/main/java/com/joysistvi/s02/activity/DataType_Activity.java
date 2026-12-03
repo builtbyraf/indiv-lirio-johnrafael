@@ -12,6 +12,7 @@ public class DataType_Activity {
         float heightInMeters = 1.65F;
         float weightInKg = 66.50F;
         double generalAverage = 1.57;
+        double price = 99.99;
         char section = 'B';
         String studentName = "John Rafael Lirio";
         String courseProgram = "Bachelor of Science in Computer Science";
@@ -24,11 +25,12 @@ public class DataType_Activity {
         System.out.println("Student ID: " + studentId);
         System.out.println("Age: " + age);
         System.out.println("Birth Year: " + birthYear);
-        System.out.printf("Height(meters): %.2f m%n", heightInMeters);
-        System.out.printf("Weight(kg): %.2f kg%n", weightInKg);
+        System.out.println("Height(meters): " + heightInMeters + " m");
+        System.out.println("Weight(kg): " + weightInKg+ " kg");
+        System.out.println("Price: " + price);
         System.out.println("Contact Number: 63" + contactNumber);
         System.out.println("Course Program: " + courseProgram);
-        System.out.printf("General Average: %.2f%n", generalAverage);
+        System.out.println("General Average: " + generalAverage);
         System.out.println("Already Graduated: " + isGraduated);
         System.out.println("=======================================================");
 
