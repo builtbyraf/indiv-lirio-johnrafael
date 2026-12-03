@@ -10,8 +10,9 @@ public class DataType_Activity {
         int studentId = 202210270;
         long contactNumber = 9212287807L;
         float heightInMeters = 1.65F;
-        float weigthInKg = 66.5F;
+        float weightInKg = 66.5F;
         double generalAverage = 1.57;
+        double price = 99.99;
         char section = 'B';
         String studentName = "John Rafael Lirio";
         String courseProgram = "Bachelor of Science in Computer Science";
@@ -25,11 +26,12 @@ public class DataType_Activity {
         System.out.println("Age: " + age);
         System.out.println("Birth Year: " + birthYear);
         System.out.println("Height(meters): " + heightInMeters + "m");
-        System.out.println("Weight(kg): " + weigthInKg+ "kg");
+        System.out.println("Weight(kg): " + weightInKg+ "kg");
         System.out.println("Contact Number: 63" + contactNumber);
         System.out.println("Course Program: " + courseProgram);
         System.out.println("General Average: " + generalAverage);
         System.out.println("Already Graduated: " + isGraduated);
+        System.out.println("Price: " + price);
         System.out.println("=======================================================");
 
     }
