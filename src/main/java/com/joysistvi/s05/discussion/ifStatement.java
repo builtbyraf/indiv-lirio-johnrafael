@@ -4,7 +4,7 @@ public class ifStatement {
 
     public static void main(String[] args) {
 
-        int grade = 62;
+        int grade = 101;
         String remark = "";
 
         if (grade >= 90 && grade <= 100){
@@ -13,8 +13,10 @@ public class ifStatement {
             remark = "B";
         } else if (grade >= 75){
             remark = "C";
-        } else {
+        } else if (grade <= 74 ) {
             remark = "F";
+        } else {
+            remark = "Invalid Input";
         }
 
         System.out.println("Remark: " + remark);
