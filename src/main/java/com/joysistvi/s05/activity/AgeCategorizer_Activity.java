@@ -1,15 +1,10 @@
 package com.joysistvi.s05.activity;
 
-import java.util.Scanner;
-
 public class AgeCategorizer_Activity {
 
     public static void main(String[] args) {
 
-        Scanner scanner = new Scanner(System.in);
-        System.out.print("Enter age: ");
-
-        int age = scanner.nextInt();
+        int age = 24;
 
 
         System.out.println("=========================================");
