@@ -1,11 +1,16 @@
 package com.joysistvi.s05.activity;
 
+import java.util.Scanner;
+
 public class AgeCategorizer_Activity {
 
     public static void main(String[] args) {
 
-        int age = 24;
-        String remark = "";
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter age: ");
+
+        int age = scanner.nextInt();
+
 
         System.out.println("=========================================");
         System.out.println("        AGE CATEGORIZER ACTIVITY         ");
@@ -16,6 +21,8 @@ public class AgeCategorizer_Activity {
             System.out.println("=========================================");
             return;
         }
+
+        String remark;
 
         if (age >= 60){
             remark = "Senior";

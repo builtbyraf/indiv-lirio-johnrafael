@@ -1,11 +1,24 @@
 package com.joysistvi.s05.discussion;
 
+import org.w3c.dom.ls.LSInput;
+
+import java.util.Scanner;
+
 public class ifStatement {
 
     public static void main(String[] args) {
 
-        int grade = 101;
-        String remark = "";
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter grade: " );
+
+        int grade = scanner.nextInt();
+
+        if (grade < 0 || grade > 100) {
+            System.out.println("Invalid Grade");
+            return;
+        }
+
+        String remark;
 
         if (grade >= 90 && grade <= 100){
             remark = "A";
@@ -13,10 +26,8 @@ public class ifStatement {
             remark = "B";
         } else if (grade >= 75){
             remark = "C";
-        } else if (grade <= 74 ) {
-            remark = "F";
         } else {
-            remark = "Invalid Input";
+            remark = "F";
         }
 
         System.out.println("Remark: " + remark);
