@@ -111,7 +111,7 @@ public class LoadRegistration_Activity {
                 return;
             }
         }
-        
+
         System.out.println();
         System.out.println("        *** " + promoName + " Promo ***");
         System.out.println("-> " + detail);
