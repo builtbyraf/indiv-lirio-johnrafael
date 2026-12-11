@@ -31,7 +31,7 @@ public class MathMethods_Activity {
         double floorArea = 64;
         double sideLength = Math.sqrt(floorArea);
         System.out.println("5. Math.sqrt(" + floorArea + ") = " + sideLength);
-        System.out.println("   For a " + floorArea + " sq. meter square shop, each wall is " + sideLength + " meters long.\n");
+        System.out.println("   For a " + floorArea + " sq. meter square room, each wall is " + sideLength + " meters long.\n");
 
         double averageCustomer = 27.6;
         long wholeCustomer = Math.round(averageCustomer);
