@@ -4,10 +4,9 @@ public class Main {
     public static void main(String[] args) {
 
         Ballpen ballpen = new Ballpen("Pilot", "Blue", 0.5, 15);
-        Ballpen ballpen2 = new Ballpen("Panda", "Red", 0.3);
         System.out.println(ballpen);
         System.out.println();
-        System.out.println(ballpen2);
+        System.out.println();
 
 //        Ballpen ballpen = new Ballpen();
 //        ballpen.setBrand("HBW");

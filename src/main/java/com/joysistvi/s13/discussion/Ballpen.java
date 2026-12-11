@@ -7,49 +7,91 @@ public class Ballpen {
     private double pointSize;
     private double weightInGrams;
 
-    public Ballpen(String brand, String color, double pointSize, double weightInGrams){
+    public Ballpen(String brand, String color, double pointSize, double weightInGrams) {
         this.brand = brand;
         this.color = color;
         this.pointSize = pointSize;
         this.weightInGrams = weightInGrams;
-
     }
 
-    public Ballpen(String brand, String color, double pointSize){
-        this.brand = brand;
-        this.color = color;
-        this.pointSize = pointSize;
-
-    }
-
-    public void setBrand(String brand){
-        this.brand = brand;
-    }
-    public String getBrand(){
+    public String getBrand() {
         return brand;
     }
 
-    public void setColor(String color){
-        this.color = color;
+    public void setBrand(String brand) {
+        this.brand = brand;
     }
-    public String getColor(){
+
+    public String getColor() {
         return color;
     }
 
-    public void setPointSize(double pointSize){
-        this.pointSize = pointSize;
+    public void setColor(String color) {
+        this.color = color;
     }
-    public double getPointSize(){
+
+    public double getPointSize() {
         return pointSize;
     }
 
-    public void setWeightInGrams(double weightInGrams){
-        this.weightInGrams = weightInGrams;
+    public void setPointSize(double pointSize) {
+        this.pointSize = pointSize;
     }
-    public double getWeightInGrams(){
+
+    public double getWeightInGrams() {
         return weightInGrams;
     }
 
+    public void setWeightInGrams(double weightInGrams) {
+        this.weightInGrams = weightInGrams;
+    }
+
+
+
+    //    public Ballpen(String brand, String color, double pointSize, double weightInGrams){
+//        this.brand = brand;
+//        this.color = color;
+//        this.pointSize = pointSize;
+//        this.weightInGrams = weightInGrams;
+//
+//    }
+//
+//    public Ballpen(String brand, String color, double pointSize){
+//        this.brand = brand;
+//        this.color = color;
+//        this.pointSize = pointSize;
+//
+//    }
+//
+//    public void setBrand(String brand){
+//        this.brand = brand;
+//    }
+//    public String getBrand(){
+//        return brand;
+//    }
+//
+//    public void setColor(String color){
+//        this.color = color;
+//    }
+//    public String getColor(){
+//        return color;
+//    }
+//
+//    public void setPointSize(double pointSize){
+//        this.pointSize = pointSize;
+//    }
+//    public double getPointSize(){
+//        return pointSize;
+//    }
+//
+//    public void setWeightInGrams(double weightInGrams){
+//        this.weightInGrams = weightInGrams;
+//    }
+//    public double getWeightInGrams(){
+//        return weightInGrams;
+//    }
+
+    @Override
     public String toString(){
         return "Brand: " + brand + "\n"
                 + "Color: " + color + "\n"
