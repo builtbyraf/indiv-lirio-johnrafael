@@ -16,8 +16,8 @@ public class Main {
 
         // Examples: replace IDs with values from your own database.
         // Uncomment ONE at a time, run, then comment it again.
-        // searchAlbums("Cut");
-        // searchSongs("Bawat");
+        // searchAlbum("Cut");
+        // searchSong("Bawat");
         // archiveAlbum(5);
         // restoreAlbum(5);
         // archiveSong(4);
@@ -338,7 +338,7 @@ public class Main {
         }
     }
 
-    static void searchAlbums(String keyword) {
+    static void searchAlbum(String keyword) {
         String query = "SELECT albums.id, albums.name, albums.year, artists.name AS artist_name " +
                 "FROM albums " +
                 "JOIN artists ON albums.artist_id = artists.id " +
@@ -562,7 +562,7 @@ public class Main {
         }
     }
 
-    static void searchSongs(String keyword) {
+    static void searchSong(String keyword) {
         String query = "SELECT songs.id, songs.title, songs.genre, songs.length, " +
                 "songs.is_archived, albums.name AS album_name " +
                 "FROM songs " +
