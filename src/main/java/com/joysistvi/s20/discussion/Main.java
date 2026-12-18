@@ -1,11 +1,6 @@
-package com.joysistvi.s20.discussion;
+package com.joysistvi.s20.activity;
 
-import java.sql.Connection;
-import java.sql.DriverManager;
-import java.sql.PreparedStatement;
-import java.sql.ResultSet;
-import java.sql.SQLException;
-import java.sql.Statement;
+import java.sql.*;
 
 public class Main {
 
@@ -16,8 +11,8 @@ public class Main {
     public static void main(String[] args) {
         viewAllAlbums();
         viewAllSongs();
-        viewArchivedAlbums();
-        viewArchivedSongs();
+        viewAllArchivedAlbums();
+        viewAllArchivedSongs();
 
         // Examples: replace IDs with values from your own database.
         // Uncomment ONE at a time, run, then comment it again.
@@ -379,7 +374,7 @@ public class Main {
     }
 
 
-    static void viewArchivedAlbums() {
+    static void viewAllArchivedAlbums() {
         String query = "SELECT albums.id, albums.name, albums.year, artists.name AS artist_name " +
                 "FROM albums " +
                 "JOIN artists ON albums.artist_id = artists.id " +
@@ -609,7 +604,7 @@ public class Main {
     }
 
     // haba naman neto sir
-    static void viewArchivedSongs() {
+    static void viewAllArchivedSongs() {
         String query = "SELECT songs.id, songs.title, songs.genre, songs.length, " +
                 "songs.is_archived, albums.name AS album_name " +
                 "FROM songs " +
