@@ -28,6 +28,8 @@ public class Main {
         // updateSong(6, "Updated Song", "Pop", "3:50", 6);
         // deleteSong(6);
         // deleteAlbum(6);
+        viewAlbumById(1);
+        // viewSongById(1);
     }
 
     static Connection connect() throws SQLException {
@@ -684,6 +686,66 @@ public class Main {
 
         } catch (SQLException e) {
             System.out.println("Restore Song Error: " + e.getMessage());
+        }
+    }
+
+    static void viewAlbumById(int id) {
+        String query = "SELECT albums.id, albums.name, albums.year, artists.name AS artist_name " +
+                "FROM albums " +
+                "JOIN artists ON albums.artist_id = artists.id " +
+                "WHERE albums.id = ?";
+
+        try (Connection conn = connect();
+             PreparedStatement prep = conn.prepareStatement(query)) {
+
+            prep.setInt(1, id);
+
+            try (ResultSet res = prep.executeQuery()) {
+                System.out.println("\n----- Album Details for ID '" + id + "' -----");
+                System.out.printf("%-4s %-22s %-6s %-20s%n", "ID", "Album", "Year", "Artist");
+
+                if (res.next()) {
+                    System.out.printf("%-4d %-22s %-6d %-20s%n",
+                            res.getInt("id"),
+                            res.getString("name"),
+                            res.getInt("year"),
+                            res.getString("artist_name"));
+                } else {
+                    System.out.println("No album found with ID " + id + ".");
+                }
+            }
+
+        } catch (SQLException e) {
+            System.out.println("View Album By ID Error: " + e.getMessage());
+        }
+    }
+
+    static void viewSongById(int id) {
+        String query = "SELECT songs.id, songs.title, songs.genre " +
+                "FROM songs " +
+                "WHERE songs.id = ?";
+
+        try (Connection conn = connect();
+             PreparedStatement prep = conn.prepareStatement(query)) {
+
+            prep.setInt(1, id);
+
+            try (ResultSet res = prep.executeQuery()) {
+                System.out.println("\n----- Song Details for ID '" + id + "' -----");
+                System.out.printf("%-4s %-25s %-20s%n", "ID", "Title", "Genre");
+
+                if (res.next()) {
+                    System.out.printf("%-4d %-25s %-20s%n",
+                            res.getInt("id"),
+                            res.getString("title"),
+                            res.getString("genre"));
+                } else {
+                    System.out.println("No song found with ID " + id + ".");
+                }
+            }
+
+        } catch (SQLException e) {
+            System.out.println("View Song By ID Error: " + e.getMessage());
         }
     }
 
