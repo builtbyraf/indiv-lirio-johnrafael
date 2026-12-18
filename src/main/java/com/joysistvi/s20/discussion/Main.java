@@ -1,4 +1,4 @@
-package com.joysistvi.s20.activity;
+package com.joysistvi.s20.discussion;
 
 import java.sql.*;
 
